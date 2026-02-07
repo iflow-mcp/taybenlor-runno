@@ -1,5 +1,5 @@
 {
-  "name": "@runno/mcp",
+  "name": "@iflow-mcp/taybenlor-runno-mcp",
   "version": "0.10.6",
   "description": "MCP Server for the Runno Sandbox",
   "keywords": [
@@ -37,7 +37,7 @@
     "url": "git+https://github.com/taybenlor/runno.git"
   },
   "bin": {
-    "runno-mcp": "dist/index.js"
+    "iflow-mcp-taybenlor-runno-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsup",
